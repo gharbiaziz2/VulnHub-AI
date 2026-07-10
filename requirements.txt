@@ -3,3 +3,4 @@ groq
 pandas
 openpyxl
 playwright
+python-dotenv
