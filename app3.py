@@ -1,8 +1,4 @@
-from flask import Flask, request, jsonify, send_from_directory
-from groq import Groq
-from dotenv import load_dotenv
 import os
-load_dotenv()
 
 app = Flask(__name__, static_folder='.')
 
