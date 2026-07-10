@@ -1,0 +1,235 @@
+CYBERSECURITY COUNCIL
+VULNERABILITY MANAGEMENT REPORT CISO LEVEL
+Boost.xlsxinvcti.xlsxCVEs.xlsxDevices.xlsxInternetfacing.xlsxapp-owner-mapping.jsonowner override
+Reporting Period: May 1 – May 31, 2025
+Generated: 2026-06-22 11:24:54
+Azure data loaded · 07/07/2026, 12:37:19
+
+Export PDF
+Refresh Data ↻
+Azure-ready · assets folder structure
+1. EXECUTIVE SUMMARY
+ONE-PAGE POSTURE
+!
+OVERALL VULNERABILITY RISK LEVEL
+HIGH
+Needs remediation focus
+1
+Critical vulnerabilities: 41 current vs 63 previous DUMMY previous.
+2
+Requested CISO SLA compliance: 6.8%; overdue: 2,744.
+3
+Top security issue: Infrastructure SLA backlog issue — 2744 vulnerabilities outside requested policy windows.
+4
+Asset coverage is strong at 99.2% (1,337/1,348 onboarded).
+5
+Major incidents / near misses: 2 items; incident tracker required for real incident history.
+TOP 3 SECURITY ISSUES
+COUNCIL FOCUS
+Infrastructure SLA backlog issue	2744 vulnerabilities outside requested policy windows	Bader, Bachar	Needs focus
+Application supply-chain findings concentration	33,793 findings in leading AppSec category	Kumarakurubaran, Kavi	Prioritize
+Internet-facing exposure issue	25 internet-facing servers identified; owners now mapped for ECL, Tableau and FileSync exposure	Bader, Bachar	Review exposure
+2. SECURITY POSTURE OVERVIEW
+52/100
+TOTAL FINDINGS
+38,822
+App + infra
+CRITICAL
+41
+vs 63 previous
+HIGH
+1,807
+Infrastructure
+INTERNET-FACING
+25
+Servers identified
+EXPLOITABLE
+111
+EPSS/proxy
+APPLICATION FINDINGS
+35,876
+INFRASTRUCTURE VULNS
+2,946
+ASSET COVERAGE
+99.2%
+TOTAL APPLICATION FINDINGS
+35,876
+Boost + Invicti
+CRITICAL APPLICATION FINDINGS
+2
+Immediate attention
+WARNING APPLICATION FINDINGS
+35,668
+Boost raw severity
+MEDIUM WEB APP FINDINGS
+5
+Invicti raw severity
+OTHER SEVERITIES
+201
+Minor / Low / informational
+APPLICATION FINDINGS BREAKDOWN BY LEADING CATEGORY
+supply-chain-missing-artifact-integrity-verification
+33,793
+top10-insecure-design
+1,525
+top10-injection
+211
+cloud-weak-configuration
+139
+top10-broken-access-control
+49
+3. VULNERABILITY TRENDS
+TREND HISTORY DEMO
+CRITICAL VULNERABILITIES OVER TIME
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+NEW VS REMEDIATED VULNERABILITIES
+New
+Remediated overlay
+SLA COMPLIANCE TREND
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+VULNERABILITY AGING
+REAL CVE AGE BUCKETS
+372
+0-30 days
+167
+31-60 days
+93
+61-90 days
+2,314
+90+ days
+Trend charts use dummy historical values; aging buckets are calculated from CVEs.xlsx.
+4. SLA / POLICY COMPLIANCE
+7/14/30/90 SLO
+SEVERITY	SLO	COMPLIANCE	WITHIN	OVERDUE
+Critical	7 days	0%	0	39
+High	14 days	2.2%	40	1,767
+Medium	30 days	12.9%	127	861
+Low	90 days	30%	33	77
+5. BUSINESS IMPACT & RISK CONTEXT
+CMDB NEEDED
+8
+CUSTOMER DATA SYSTEMS
+5
+REVENUE SYSTEMS
+18
+PRODUCTION SYSTEMS
+6
+IDENTITY SYSTEMS
+4
+CLOUD INFRASTRUCTURE
+Business impact counts are dummy until crown-jewel / CMDB tags are provided.
+6. TOP 10 ISSUES
+ISSUE PRIORITY LOGIC
+RANK	ISSUE	IMPACT	OWNER	STATUS
+1	Infrastructure SLA backlog issue	2744 vulnerabilities outside requested policy windows	Bader, Bachar	Needs focus
+2	Application supply-chain findings concentration	33,793 supply-chain integrity findings	Kumarakurubaran, Kavi	Prioritize
+3	90+ day vulnerability aging issue	2314 vulnerabilities older than 90 days	Bader, Bachar	Needs focus
+4	High-severity infrastructure exposure	1807 high infrastructure vulnerabilities	Bader, Bachar	In progress
+5	Critical vulnerability backlog	41 total critical findings across AppSec and Infrastructure	Kumarakurubaran, Kavi	In progress
+6	Exploitable vulnerabilities	111 vulnerabilities flagged as exploitable/proxy	Bader, Bachar / Kumarakurubaran, Kavi	Validate
+7	Internet-facing server exposure issue	25 internet-facing servers: External Cli, Tableau and FileSync owner mapping added	Bader, Bachar	Review exposure
+8	Application injection category	211 injection-related findings	Kumarakurubaran, Kavi	In progress
+9	High exposure devices	74 devices with High exposure level	Bader, Bachar	Investigate
+10	Business-critical mapping gap	Cannot fully translate technical vulnerabilities into business risk until CMDB/crown-jewel mapping is complete	Kumarakurubaran, Kavi	Action required
+Issue priority = severity + exploitability + exposure + aging + business context.
+7. EXPLOITABLE VULNERABILITIES
+KEV / THREAT INTEL
+EXPLOITABLE
+111
+KEV
+12 DUMMY until CISA KEV correlation is loaded
+PUBLIC EXPLOIT
+27 DUMMY until threat-intel feed is loaded
+Calculated from available exploit / KEV indicators where present, plus EPSS >= 0.5 as a proxy.
+8. ASSET COVERAGE
+SCANNED VS INVENTORY
+99.2%
+OVERALL
+99.5%
+SERVERS
+99.2%
+ENDPOINTS
+92%
+CLOUD
+85%
+APPLICATIONS
+Unscanned assets: 11 / 1,348. Cloud/App values are DUMMY until target inventories are provided.
+9. ROOT CAUSE ANALYSIS
+AI-READY
+Patch management gaps
+34%
+Legacy systems
+21%
+Configuration issues
+18%
+Poor asset inventory
+14%
+Third-party software
+13%
+10. REMEDIATION OWNERSHIP
+ACCOUNTABILITY
+TEAM	OWNER NAME	CRITICAL	OVERDUE	TREND
+Infrastructure / Ops	Bader, Bachar	39	2,744	Needs focus
+Application Platforms	Kumarakurubaran, Kavi	2	Data required	Prioritize
+Data / SQL / Reporting	Kumarakurubaran, Kavi	Mapped owner data	Data required	Validate
+Middleware	Kumarakurubaran, Kavi	Mapped owner data	Data required	Stable
+BI / Tableau / FileSync	Kumarakurubaran, Kavi	Mapped owner data	Data required	Review exposure
+App owner mapping added: 165 server mappings; 25 internet-facing assets mapped.
+APP / ROLE	CODE	APP OWNER	INFRASTRUCTURE OWNER
+Access Platform	ap	Kumarakurubaran, Kavi	Bader, Bachar
+Tableau	tbl	Kumarakurubaran, Kavi	Bader, Bachar
+Attrib / Attrib Eng	att	Kumarakurubaran, Kavi	Bader, Bachar
+Data / Internal Data	dtd	Kumarakurubaran, Kavi	Bader, Bachar
+IC Client Portal / Internal Cli / External Cli	com / icl / ecl	Kumarakurubaran, Kavi	Bader, Bachar
+IC Admin	adm / admin	Kumarakurubaran, Kavi	Bader, Bachar
+Ops / Ops Secure	ops / osc	Kumarakurubaran, Kavi	Bader, Bachar
+Redis	red	Kumarakurubaran, Kavi	Bader, Bachar
+11. MATURITY METRICS
+FORMULAS
+Mean Time to Detect (MTTD)	2.6 days	↓ 19%
+Mean Time to Remediate (MTTR)	14.2 days	↓ 21%
+SLA compliance rate	6.8%	Current real from age vs SLO
+Risk reduction %	34.9%	DUMMY previous period
+Coverage %	99.2%	Current real
+Automation %	68%	DUMMY
+Mean Time to Detect (MTTD): AVG(detection date - first seen date) · Mean Time to Remediate (MTTR): AVG(remediation closed date - detection date) · SLA compliance rate: Closed/within policy ÷ total vulnerabilities · Risk reduction %: (previous risk - current risk) ÷ previous risk · Coverage %: onboarded assets ÷ total assets · Automation %: automated remediation workflows ÷ total workflows
+12. EXCEPTIONS & RISK ACCEPTANCE
+TRACKER PLACEHOLDER
+EXCEPTION	JUSTIFICATION	EXPIRY	STATUS
+Legacy application server	No patch available; migration planned	2025-06-30	Accepted
+Third-party vendor system	Vendor remediation in progress	2025-07-15	Temporary
+Old OS in isolated network	Replacement roadmap	2025-08-31	Temporary
+13. MAJOR INITIATIVES
+PROGRESS
+Patch automation rollout
+72%
+Asset inventory improvement
+80%
+Cloud scanning deployment
+60%
+DevSecOps integration
+45%
+14. RECOMMENDED COUNCIL ACTIONS
+DECISIONS REQUESTED
+1
+Enforce SLA accountability across owning teams
+2
+Prioritize exploitable and internet-facing Critical/High risks
+3
+Approve crown-jewel/business criticality tagging
+4
+Approve exception tracker as source of truth
+5
+Implement monthly snapshots for trends, MTTR and risk reduction
+CONTINUED FOCUS ON REMEDIATION, AUTOMATION, AND ACCOUNTABILITY IS REQUIRED TO REDUCE RISK.
+Files are structured under /assets: css, js, data, raw data, images.

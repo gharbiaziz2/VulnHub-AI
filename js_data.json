@@ -1,0 +1,4380 @@
+{
+  "location": {
+    "ancestorOrigins": {},
+    "href": "https://innocapcisodash001.z9.web.core.windows.net/",
+    "origin": "https://innocapcisodash001.z9.web.core.windows.net",
+    "protocol": "https:",
+    "host": "innocapcisodash001.z9.web.core.windows.net",
+    "hostname": "innocapcisodash001.z9.web.core.windows.net",
+    "port": "",
+    "pathname": "/",
+    "search": "",
+    "hash": "",
+    "assign": null,
+    "reload": null,
+    "replace": null,
+    "toString": null
+  },
+  "performance": {
+    "timeOrigin": 1783424230186.1,
+    "timing": {
+      "connectStart": 1783424237502,
+      "secureConnectionStart": 1783424237617,
+      "unloadEventEnd": 0,
+      "domainLookupStart": 1783424237455,
+      "domainLookupEnd": 1783424237501,
+      "responseStart": 1783424237979,
+      "connectEnd": 1783424237857,
+      "responseEnd": 1783424237979,
+      "requestStart": 1783424237858,
+      "domLoading": 1783424237982,
+      "redirectStart": 0,
+      "loadEventEnd": 1783424238612,
+      "domComplete": 1783424238612,
+      "navigationStart": 1783424230186,
+      "loadEventStart": 1783424238612,
+      "domContentLoadedEventEnd": 1783424238612,
+      "unloadEventStart": 0,
+      "redirectEnd": 0,
+      "domInteractive": 1783424238608,
+      "fetchStart": 1783424230186,
+      "domContentLoadedEventStart": 1783424238608
+    },
+    "navigation": {
+      "type": 0,
+      "redirectCount": 0
+    }
+  },
+  "CISO_DASHBOARD_DATA": {
+    "generatedAt": "2026-06-22 11:24:54",
+    "reportingPeriod": "May 1 – May 31, 2025",
+    "dataSources": [
+      {
+        "file": "Boost.xlsx",
+        "section": "Application security findings",
+        "location": "assets/data/raw/Boost.xlsx"
+      },
+      {
+        "file": "invcti.xlsx",
+        "section": "Application security findings",
+        "location": "assets/data/raw/invcti.xlsx"
+      },
+      {
+        "file": "CVEs.xlsx",
+        "section": "Infrastructure vulnerabilities, aging, SLA",
+        "location": "assets/data/raw/CVEs.xlsx"
+      },
+      {
+        "file": "Devices.xlsx",
+        "section": "Asset coverage and exposure",
+        "location": "assets/data/raw/Devices.xlsx"
+      },
+      {
+        "file": "Internetfacing.xlsx",
+        "section": "Internet-facing servers",
+        "location": "assets/data/raw/Internetfacing.xlsx"
+      },
+      {
+        "file": "app-owner-mapping.json",
+        "section": "Application owner enrichment",
+        "location": "assets/data/owners/app-owner-mapping.json"
+      },
+      {
+        "file": "owner override",
+        "section": "Application and infrastructure ownership",
+        "location": "assets/data/owners/app-owner-mapping.json",
+        "note": "Application owner: Kumarakurubaran, Kavi; Infrastructure owner: Bader, Bachar"
+      }
+    ],
+    "summaryNumbers": {
+      "totalFindings": 38822,
+      "applicationFindings": 35876,
+      "infrastructureVulnerabilities": 2946,
+      "assetCoveragePct": 99.2,
+      "internetFacingServers": 25,
+      "riskScore": 52,
+      "riskLevel": "High",
+      "totalCritical": 41,
+      "totalHigh": 1807,
+      "totalMedium": 993,
+      "aging90Plus": 2314,
+      "slaCompliancePct": 6.8,
+      "overdueTotal": 2744,
+      "exploitableVulnerabilities": 111,
+      "totalWarning": 35668
+    },
+    "sections": {
+      "executiveSummary": {
+        "riskLevel": "High",
+        "riskTrend": "Needs remediation focus",
+        "postureScore": 52,
+        "keyChangesSinceLastReport": [
+          {
+            "label": "Critical vulnerabilities",
+            "value": "41 current vs 63 previous",
+            "delta": "-34.9%",
+            "dataStatus": "DUMMY previous period"
+          },
+          {
+            "label": "High vulnerabilities",
+            "value": "1807 infrastructure high",
+            "delta": "Historical baseline required",
+            "dataStatus": "Current real / trend required"
+          },
+          {
+            "label": "SLA compliance",
+            "value": "6.8% using CISO SLO policy",
+            "delta": "Trend uses demo history",
+            "dataStatus": "Current real / previous dummy"
+          }
+        ],
+        "top3Risks": [
+          {
+            "risk": "Infrastructure SLA backlog issue",
+            "impact": "2744 vulnerabilities outside requested policy windows",
+            "owner": "Bader, Bachar",
+            "status": "Needs focus"
+          },
+          {
+            "risk": "Application supply-chain findings concentration",
+            "impact": "33,793 findings in leading AppSec category",
+            "owner": "Kumarakurubaran, Kavi",
+            "status": "Prioritize"
+          },
+          {
+            "risk": "Internet-facing exposure issue",
+            "impact": "25 internet-facing servers identified; owners now mapped for ECL, Tableau and FileSync exposure",
+            "owner": "Bader, Bachar",
+            "status": "Review exposure"
+          }
+        ],
+        "progressAgainstGoals": {
+          "slaCompliancePct": 6.8,
+          "assetCoveragePct": 99.2,
+          "criticalReductionPct": 34.9,
+          "overdueCount": 2744,
+          "status": "Below SLA target; asset coverage is strong but remediation backlog requires acceleration."
+        },
+        "majorIncidentsNearMisses": [
+          {
+            "event": "No major vulnerability-related incident recorded in provided data",
+            "severity": "Info",
+            "dataStatus": "DUMMY / requires incident tracker"
+          },
+          {
+            "event": "Near miss: internet-facing exposure review required",
+            "severity": "Medium",
+            "dataStatus": "Derived from Internetfacing.xlsx"
+          }
+        ]
+      },
+      "riskPosture": {
+        "totalFindings": 38822,
+        "applicationFindings": 35876,
+        "infrastructureVulnerabilities": 2946,
+        "severity": {
+          "Critical": 41,
+          "High": 1807,
+          "Warning": 35668,
+          "Medium": 993,
+          "Low": 311,
+          "Unknown": 2
+        },
+        "criticalCurrent": 41,
+        "criticalPrevious": 63,
+        "internetFacingServers": 25,
+        "internetFacingCritical": "7 DUMMY until asset-to-CVE correlation is available",
+        "crownJewelSystemsAffected": "18 DUMMY until crown-jewel/business tags are provided",
+        "exploitableVulnerabilities": 111,
+        "applicationSeverityNote": "Boost raw severity uses Warning; only Invicti has Medium application findings."
+      },
+      "vulnerabilityTrends": {
+        "months": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "criticalVulnerabilities": [
+          63,
+          59,
+          55,
+          52,
+          46,
+          41
+        ],
+        "newVulnerabilities": [
+          540,
+          610,
+          470,
+          530,
+          450,
+          420
+        ],
+        "remediatedVulnerabilities": [
+          430,
+          520,
+          580,
+          610,
+          640,
+          690
+        ],
+        "mttrDays": [
+          22,
+          21,
+          19,
+          18,
+          16,
+          14.2
+        ],
+        "slaCompliancePct": [
+          62,
+          66,
+          69,
+          72,
+          77,
+          6.8
+        ],
+        "agingBuckets": [
+          {
+            "name": "0-30 days",
+            "count": 372
+          },
+          {
+            "name": "31-60 days",
+            "count": 167
+          },
+          {
+            "name": "61-90 days",
+            "count": 93
+          },
+          {
+            "name": "90+ days",
+            "count": 2314
+          }
+        ],
+        "dataStatus": "Trend lines use DUMMY historical values because provided files are point-in-time snapshots."
+      },
+      "slaPolicyCompliance": {
+        "policy": {
+          "Critical": 7,
+          "High": 14,
+          "Medium": 30,
+          "Low": 90,
+          "Unknown": 90
+        },
+        "weightedCompliancePct": 6.8,
+        "overdueTotal": 2744,
+        "criticalOverdue": 39,
+        "highOverdue": 1767,
+        "bySeverity": [
+          {
+            "severity": "Critical",
+            "targetDays": 7,
+            "total": 39,
+            "within": 0,
+            "overdue": 39,
+            "compliancePct": 0
+          },
+          {
+            "severity": "High",
+            "targetDays": 14,
+            "total": 1807,
+            "within": 40,
+            "overdue": 1767,
+            "compliancePct": 2.2
+          },
+          {
+            "severity": "Medium",
+            "targetDays": 30,
+            "total": 988,
+            "within": 127,
+            "overdue": 861,
+            "compliancePct": 12.9
+          },
+          {
+            "severity": "Low",
+            "targetDays": 90,
+            "total": 110,
+            "within": 33,
+            "overdue": 77,
+            "compliancePct": 30
+          }
+        ],
+        "teamsMissingSla": [
+          {
+            "team": "Infrastructure",
+            "overdue": 2744,
+            "severityFocus": "Critical/High",
+            "dataStatus": "Derived from CVE aging"
+          },
+          {
+            "team": "Application",
+            "overdue": "Data required",
+            "severityFocus": "AppSec workflow aging required",
+            "dataStatus": "DUMMY"
+          }
+        ]
+      },
+      "businessImpactRiskContext": {
+        "note": "Business system exposure requires CMDB/crown-jewel mapping. Counts below are DUMMY placeholders for the CISO visual.",
+        "systems": [
+          {
+            "system": "Customer data systems",
+            "critical": 8,
+            "high": 31,
+            "dataStatus": "DUMMY"
+          },
+          {
+            "system": "Revenue systems",
+            "critical": 5,
+            "high": 24,
+            "dataStatus": "DUMMY"
+          },
+          {
+            "system": "Production systems",
+            "critical": 18,
+            "high": 96,
+            "dataStatus": "DUMMY"
+          },
+          {
+            "system": "Identity systems",
+            "critical": 6,
+            "high": 19,
+            "dataStatus": "DUMMY"
+          },
+          {
+            "system": "Cloud infrastructure",
+            "critical": 4,
+            "high": 28,
+            "dataStatus": "DUMMY"
+          }
+        ]
+      },
+      "top10Risks": [
+        {
+          "rank": 1,
+          "risk": "Infrastructure SLA backlog issue",
+          "indicator": "SLA overdue volume",
+          "impact": "2744 vulnerabilities outside requested policy windows",
+          "owner": "Bader, Bachar",
+          "status": "Needs focus"
+        },
+        {
+          "rank": 2,
+          "risk": "Application supply-chain findings concentration",
+          "indicator": "Volume by category",
+          "impact": "33,793 supply-chain integrity findings",
+          "owner": "Kumarakurubaran, Kavi",
+          "status": "Prioritize"
+        },
+        {
+          "rank": 3,
+          "risk": "90+ day vulnerability aging issue",
+          "indicator": "Aging bucket",
+          "impact": "2314 vulnerabilities older than 90 days",
+          "owner": "Bader, Bachar",
+          "status": "Needs focus"
+        },
+        {
+          "rank": 4,
+          "risk": "High-severity infrastructure exposure",
+          "indicator": "Severity count",
+          "impact": "1807 high infrastructure vulnerabilities",
+          "owner": "Bader, Bachar",
+          "status": "In progress"
+        },
+        {
+          "rank": 5,
+          "risk": "Critical vulnerability backlog",
+          "indicator": "Critical count",
+          "impact": "41 total critical findings across AppSec and Infrastructure",
+          "owner": "Kumarakurubaran, Kavi",
+          "status": "In progress"
+        },
+        {
+          "rank": 6,
+          "risk": "Exploitable vulnerabilities",
+          "indicator": "EPSS / exploit proxy",
+          "impact": "111 vulnerabilities flagged as exploitable/proxy",
+          "owner": "Bader, Bachar / Kumarakurubaran, Kavi",
+          "status": "Validate"
+        },
+        {
+          "rank": 7,
+          "risk": "Internet-facing server exposure issue",
+          "indicator": "External exposure list",
+          "impact": "25 internet-facing servers: External Cli, Tableau and FileSync owner mapping added",
+          "owner": "Bader, Bachar",
+          "status": "Review exposure"
+        },
+        {
+          "rank": 8,
+          "risk": "Application injection category",
+          "indicator": "AppSec category",
+          "impact": "211 injection-related findings",
+          "owner": "Kumarakurubaran, Kavi",
+          "status": "In progress"
+        },
+        {
+          "rank": 9,
+          "risk": "High exposure devices",
+          "indicator": "Asset exposure level",
+          "impact": "74 devices with High exposure level",
+          "owner": "Bader, Bachar",
+          "status": "Investigate"
+        },
+        {
+          "rank": 10,
+          "risk": "Business-critical mapping gap",
+          "indicator": "Missing crown-jewel data",
+          "impact": "Cannot fully translate technical vulnerabilities into business risk until CMDB/crown-jewel mapping is complete",
+          "owner": "Kumarakurubaran, Kavi",
+          "status": "Action required"
+        }
+      ],
+      "exploitableVulnerabilities": {
+        "count": 111,
+        "kevListCount": "12 DUMMY until CISA KEV correlation is loaded",
+        "publicExploitAvailable": "27 DUMMY until threat-intel feed is loaded",
+        "remediatedWithinSlaPct": "Data required without closure dates",
+        "averageExposureDays": "Data required without first-seen/closed dates",
+        "method": "Calculated from available exploit / KEV indicators where present, plus EPSS >= 0.5 as a proxy."
+      },
+      "assetCoverage": {
+        "overall": 99.2,
+        "totalAssets": 1348,
+        "onboarded": 1337,
+        "unscanned": 11,
+        "serverCoverage": 99.5,
+        "endpointCoverage": 99.2,
+        "cloudCoverage": "92 DUMMY until cloud inventory target is provided",
+        "applicationCoverage": "85 DUMMY until application inventory target is provided",
+        "coverageByType": [
+          {
+            "type": "End-user compute",
+            "total": 597,
+            "onboarded": 592,
+            "coverage": 99.2
+          },
+          {
+            "type": "Windows notebooks/workstations",
+            "total": 531,
+            "onboarded": 527,
+            "coverage": 99.2
+          },
+          {
+            "type": "Windows servers",
+            "total": 193,
+            "onboarded": 192,
+            "coverage": 99.5
+          },
+          {
+            "type": "Linux",
+            "total": 23,
+            "onboarded": 22,
+            "coverage": 95.7
+          },
+          {
+            "type": "Virtual desktop",
+            "total": 3,
+            "onboarded": 3,
+            "coverage": 100
+          },
+          {
+            "type": "AKS",
+            "total": 1,
+            "onboarded": 1,
+            "coverage": 100
+          }
+        ],
+        "exposure": [
+          {
+            "level": "Medium",
+            "assets": 1255,
+            "pct": 93.1
+          },
+          {
+            "level": "High",
+            "assets": 74,
+            "pct": 5.5
+          },
+          {
+            "level": "No data available",
+            "assets": 15,
+            "pct": 1.1
+          },
+          {
+            "level": "Low",
+            "assets": 4,
+            "pct": 0.3
+          }
+        ]
+      },
+      "rootCauseAnalysis": {
+        "items": [
+          {
+            "cause": "Patch management gaps",
+            "pct": 34,
+            "dataStatus": "DUMMY model/analysis"
+          },
+          {
+            "cause": "Legacy systems",
+            "pct": 21,
+            "dataStatus": "DUMMY model/analysis"
+          },
+          {
+            "cause": "Configuration issues",
+            "pct": 18,
+            "dataStatus": "DUMMY model/analysis"
+          },
+          {
+            "cause": "Poor asset inventory",
+            "pct": 14,
+            "dataStatus": "DUMMY model/analysis"
+          },
+          {
+            "cause": "Third-party software",
+            "pct": 13,
+            "dataStatus": "DUMMY model/analysis"
+          }
+        ],
+        "note": "Can be generated by AI model from findings categories, exception reasons, and remediation history."
+      },
+      "remediationOwnership": {
+        "teams": [
+          {
+            "team": "Infrastructure / Ops",
+            "ownerName": "Bader, Bachar",
+            "critical": 39,
+            "overdue": 2744,
+            "trend": "Needs focus"
+          },
+          {
+            "team": "Application Platforms",
+            "ownerName": "Kumarakurubaran, Kavi",
+            "critical": 2,
+            "overdue": "Data required",
+            "trend": "Prioritize"
+          },
+          {
+            "team": "Data / SQL / Reporting",
+            "ownerName": "Kumarakurubaran, Kavi",
+            "critical": "Mapped owner data",
+            "overdue": "Data required",
+            "trend": "Validate"
+          },
+          {
+            "team": "Middleware",
+            "ownerName": "Kumarakurubaran, Kavi",
+            "critical": "Mapped owner data",
+            "overdue": "Data required",
+            "trend": "Stable"
+          },
+          {
+            "team": "BI / Tableau / FileSync",
+            "ownerName": "Kumarakurubaran, Kavi",
+            "critical": "Mapped owner data",
+            "overdue": "Data required",
+            "trend": "Review exposure"
+          }
+        ],
+        "ownerMatrix": [
+          {
+            "code": "ap",
+            "application": "Access Platform",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "tbl",
+            "application": "Tableau",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "att",
+            "application": "Attrib / Attrib Eng",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "dtd",
+            "application": "Data / Internal Data",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "com / icl / ecl",
+            "application": "IC Client Portal / Internal Cli / External Cli",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "adm / admin",
+            "application": "IC Admin",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "ops / osc",
+            "application": "Ops / Ops Secure",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "red",
+            "application": "Redis",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "sql",
+            "application": "SQL Main Data Cluster",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "srs",
+            "application": "SSRS",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          }
+        ],
+        "internetFacingOwnerBreakdown": [
+          {
+            "owner": "Bader, Bachar",
+            "count": 25,
+            "email": "TBD"
+          }
+        ],
+        "recommendations": [
+          "Use Kumarakurubaran, Kavi as the default application owner for application/platform remediation accountability.",
+          "Use Bader, Bachar as the default infrastructure owner for infrastructure, exposure, and hosting remediation accountability.",
+          "Continue to validate server-to-application mappings against CMDB before formal SLA escalation.",
+          "Create aging SLA breach reporting by application owner and infrastructure owner."
+        ],
+        "generatedAt": "2026-06-22 11:24:54"
+      },
+      "programMaturity": {
+        "metrics": [
+          {
+            "metric": "Mean Time to Detect (MTTD)",
+            "value": "2.6 days",
+            "change": "↓ 19%",
+            "dataStatus": "DUMMY until detection history is available",
+            "formula": "AVG(detection date - first seen date)"
+          },
+          {
+            "metric": "Mean Time to Remediate (MTTR)",
+            "value": "14.2 days",
+            "change": "↓ 21%",
+            "dataStatus": "DUMMY until closure dates are available",
+            "formula": "AVG(remediation closed date - detection date)"
+          },
+          {
+            "metric": "SLA compliance rate",
+            "value": "6.8%",
+            "change": "Current real from age vs SLO",
+            "dataStatus": "Derived from CVE age",
+            "formula": "Closed/within policy ÷ total vulnerabilities"
+          },
+          {
+            "metric": "Risk reduction %",
+            "value": "34.9%",
+            "change": "DUMMY previous period",
+            "dataStatus": "DUMMY historical baseline",
+            "formula": "(previous risk - current risk) ÷ previous risk"
+          },
+          {
+            "metric": "Coverage %",
+            "value": "99.2%",
+            "change": "Current real",
+            "dataStatus": "Derived from Devices.xlsx",
+            "formula": "onboarded assets ÷ total assets"
+          },
+          {
+            "metric": "Automation %",
+            "value": "68%",
+            "change": "DUMMY",
+            "dataStatus": "DUMMY",
+            "formula": "automated remediation workflows ÷ total workflows"
+          }
+        ]
+      },
+      "exceptionsRiskAcceptance": {
+        "note": "Create/update a separate risk acceptance tracker. Current rows are DUMMY examples.",
+        "items": [
+          {
+            "exception": "Legacy application server",
+            "justification": "No patch available; migration planned",
+            "expiryDate": "2025-06-30",
+            "status": "Accepted",
+            "dataStatus": "DUMMY"
+          },
+          {
+            "exception": "Third-party vendor system",
+            "justification": "Vendor remediation in progress",
+            "expiryDate": "2025-07-15",
+            "status": "Temporary",
+            "dataStatus": "DUMMY"
+          },
+          {
+            "exception": "Old OS in isolated network",
+            "justification": "Replacement roadmap",
+            "expiryDate": "2025-08-31",
+            "status": "Temporary",
+            "dataStatus": "DUMMY"
+          }
+        ]
+      },
+      "majorInitiatives": {
+        "items": [
+          {
+            "initiative": "Patch automation rollout",
+            "progressPct": 72,
+            "status": "On track"
+          },
+          {
+            "initiative": "Asset inventory improvement",
+            "progressPct": 80,
+            "status": "On track"
+          },
+          {
+            "initiative": "Cloud scanning deployment",
+            "progressPct": 60,
+            "status": "At risk"
+          },
+          {
+            "initiative": "DevSecOps integration",
+            "progressPct": 45,
+            "status": "Starting"
+          }
+        ]
+      },
+      "recommendedCouncilActions": {
+        "items": [
+          "Enforce SLA accountability across owning teams",
+          "Prioritize exploitable and internet-facing Critical/High risks",
+          "Approve crown-jewel/business criticality tagging",
+          "Approve exception tracker as source of truth",
+          "Implement monthly snapshots for trends, MTTR and risk reduction"
+        ]
+      },
+      "mustHaveMetrics": {
+        "items": [
+          {
+            "metric": "Critical vulnerabilities current vs trend",
+            "value": "41 vs 63",
+            "status": "Current real / previous dummy"
+          },
+          {
+            "metric": "Internet-facing vulnerabilities",
+            "value": "25 servers; vuln correlation required",
+            "status": "Partial real"
+          },
+          {
+            "metric": "Exploitable vulnerabilities",
+            "value": 111,
+            "status": "Derived from indicators/EPSS proxy"
+          },
+          {
+            "metric": "SLA compliance %",
+            "value": "6.8%",
+            "status": "Derived from CVE age vs requested SLO"
+          },
+          {
+            "metric": "MTTR",
+            "value": "14.2 days",
+            "status": "DUMMY until closure dates are available"
+          },
+          {
+            "metric": "Vulnerability aging 90+ days",
+            "value": 2314,
+            "status": "Real from CVE age"
+          },
+          {
+            "metric": "Asset coverage %",
+            "value": "99.2%",
+            "status": "Real from Devices.xlsx"
+          },
+          {
+            "metric": "Top 10 risks",
+            "value": "10 ranked risks",
+            "status": "Mixed real + dummy logic"
+          },
+          {
+            "metric": "Business system exposure",
+            "value": "28 critical/high production-system demo",
+            "status": "DUMMY until CMDB mapping"
+          },
+          {
+            "metric": "Risk reduction trend",
+            "value": "34.9%",
+            "status": "DUMMY previous period"
+          }
+        ]
+      },
+      "appOwnerMapping": {
+        "source": "Owner override requested by user: all application ownership mapped to Kumarakurubaran, Kavi; infrastructure ownership mapped to Bader, Bachar. Original detailed mapping retained only in raw/source exports if needed.",
+        "generatedAt": "2026-06-22 11:24:54",
+        "contacts": {
+          "Kumarakurubaran, Kavi": "TBD",
+          "Bader, Bachar": "TBD"
+        },
+        "ownerSummaryByApplicationRole": [
+          {
+            "code": "ap",
+            "application": "Access Platform",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "tbl",
+            "application": "Tableau",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "att",
+            "application": "Attrib / Attrib Eng",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "dtd",
+            "application": "Data / Internal Data",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "com / icl / ecl",
+            "application": "IC Client Portal / Internal Cli / External Cli",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "adm / admin",
+            "application": "IC Admin",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "ops / osc",
+            "application": "Ops / Ops Secure",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "red",
+            "application": "Redis",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "sql",
+            "application": "SQL Main Data Cluster",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "srs",
+            "application": "SSRS",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "eng",
+            "application": "SE / Stat Engine",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "sis / dld / blb",
+            "application": "SSIS / HM Loader",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "rmq",
+            "application": "RabbitMQ",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "blg",
+            "application": "BBG Proxy",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "code": "fss",
+            "application": "FileSync",
+            "primaryOwner": "Kumarakurubaran, Kavi",
+            "techAdmin": "Bader, Bachar",
+            "ownerEmail": "TBD",
+            "techAdminEmail": "TBD",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          }
+        ],
+        "internetFacingOwnerMapping": [
+          {
+            "server": "swpfmeclpcu8sq6",
+            "env": "Prod",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclpcugodd",
+            "env": "Prod",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclpcupnpr",
+            "env": "Prod",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclpcuruv3",
+            "env": "Prod",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclqcug0nr",
+            "env": "QA",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclqcu56sv",
+            "env": "QA",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclqcu1vup",
+            "env": "QA",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmeclqcu4m9a",
+            "env": "QA",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmecltcucrl8",
+            "env": "Test",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblqcuhb3p",
+            "env": "QA",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblqcuanmk",
+            "env": "QA",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblqcue8et",
+            "env": "QA",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblqcuh85o",
+            "env": "QA",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblqcuj47c",
+            "env": "QA",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swmtltblpcuirls",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swmtltblpcuyjak",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblpcu5ha6",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblpcu7mno",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblpculyf3",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblpcurn36",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmtblpcuycr6",
+            "env": "Prod",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmfsspcuowh2",
+            "env": "Prod",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmfsspcuv49o",
+            "env": "Prod",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmfssqcunqn2",
+            "env": "QA",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "server": "swpfmfssqcuq78o",
+            "env": "QA",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          }
+        ],
+        "serverOwnerMapping": [
+          {
+            "env": "Dev",
+            "server": "vmwclnwapdusc01",
+            "applicationRole": "Access Platform",
+            "code": "ap",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnwatdusc01",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnattdusc01",
+            "applicationRole": "Attrib Eng",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnattdusc02",
+            "applicationRole": "Attrib Eng",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclndatdusc01",
+            "applicationRole": "Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnwhmdusc01",
+            "applicationRole": "IC Client portal",
+            "code": "com",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnwbhdusc01",
+            "applicationRole": "IC Admin",
+            "code": "admin",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnwosdusc01",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnreddusc01",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnsqldusc01",
+            "applicationRole": "SQL",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnssrdusc01",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnsttdusc01",
+            "applicationRole": "SE",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnst2dusc01",
+            "applicationRole": "SE",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnblbdusc01",
+            "applicationRole": "HM Loader",
+            "code": "blb",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "vmwclnsisdusc01",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "slpfmrbmqdcu001",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "slpfmrbmqdcu002",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "slpfmrdisdcu001",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Dev",
+            "server": "slpfmrdisdcu002",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmadmtcuh85w",
+            "applicationRole": "IC Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmadmtcun6ez",
+            "applicationRole": "IC Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmatttcu1taj",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmatttcubr4b",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmblgtcu1w2r",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmblgtcuaklp",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmicltcu1c33",
+            "applicationRole": "Internal Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmicltcu27fs",
+            "applicationRole": "Internal Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmdtdtcuo6zn",
+            "applicationRole": "Internal Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmdtdtcuq1a4",
+            "applicationRole": "Internal Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmopstcubvh3",
+            "applicationRole": "Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmopstcuo5ry",
+            "applicationRole": "Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmosctcua5vf",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmosctcut81w",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmengtcuegqc",
+            "applicationRole": "SE",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmengtculq1w",
+            "applicationRole": "SE",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmsqltcu0001",
+            "applicationRole": "SQL",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmdldtcud1vw",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "swpfmsrstcuy2ip",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "slpfmrmqtcumgnd",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test-01",
+            "server": "slpfmredtcuzehd",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmfsspcuv49o",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmadmqculi23",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmadmqcum47d",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmattqcule3t",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmattqcurs5f",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmattqcu3vd9",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmblgqcuij73",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmblgqcu0i81",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmdldqcuzef7",
+            "applicationRole": "SSIS",
+            "code": "dld",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmdldqcuzvq9",
+            "applicationRole": "SSIS",
+            "code": "dld",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmdldqcuiowc",
+            "applicationRole": "SSIS",
+            "code": "dld",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmdtdqcungxl",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmdtdqcum3pi",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmeclqcug0nr",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmeclqcu56sv",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmengqcu0cus",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmengqcu25gl",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmengqcu2xtz",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmiclqcun5qq",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmiclqcuf3yb",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmopsqcus4on",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmopsqcu3i8o",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmoscqcu23q7",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmredqcu7ncr",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmredqcuisj4",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmredqculdyy",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmredqcugh6w",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmredqcu8j8w",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "slpfmrmqqcufrm2",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsqlqcu0001",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsqlqcu0002",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsqlqcu0003",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsqlqcu0004",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsrsqcuwtnq",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmsrsqcuf2sn",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcuhb3p",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtbxqcuag86",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcua60x",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmoscpcuomb2",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmoscpcu57r8",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmoscpcuyye4",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmoscpcua9ta",
+            "applicationRole": "Ops Secure",
+            "code": "osc",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmadmpcub2pl",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmadmpcu75d4",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmadmpcu3qya",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmadmpcu57xr",
+            "applicationRole": "Web server internal - Admin",
+            "code": "adm",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcufphc",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcuv6if",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcuxr8x",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcuvhiw",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcufxup",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcu4jtt",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcuevkm",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcu7fa4",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmattpcumgim",
+            "applicationRole": "Attrib",
+            "code": "att",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmblgpcuoyca",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmblgpcu3afb",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmblgpcu7rp3",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmblgpcu832j",
+            "applicationRole": "BBG Proxy",
+            "code": "blg",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdtdpcuv0ap",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdtdpcu3k4e",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdtdpcuo8ik",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdtdpcu4yet",
+            "applicationRole": "Web server internal - Data",
+            "code": "dtd",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmeclpcupnpr",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmeclpcugodd",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmeclpcu8sq6",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmeclpcuruv3",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmiclpcu7p2c",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmiclpcuvooi",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmiclpcu15px",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmiclpcut1i8",
+            "applicationRole": "Web server internal - Cli",
+            "code": "icl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmopspcuazfo",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmopspcuctcs",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmopspcuo6qs",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmopspcutf5i",
+            "applicationRole": "Web server internal - Ops",
+            "code": "ops",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmrmqpcu9u3b",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmrmqpcuw9cl",
+            "applicationRole": "RabbitMQ",
+            "code": "rmq",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmredpcu41or",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmredpcu4ibg",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmredpcu5ic5",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "slpfmredpcugksj",
+            "applicationRole": "Redis",
+            "code": "red",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0001",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0002",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0003",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0004",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0005",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0006",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0007",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsqlpcu0008",
+            "applicationRole": "SQL Main Data Cluster",
+            "code": "sql",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdldpcuq75l",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdldpcu800l",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdldpcuiv6a",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmdldpcu5lws",
+            "applicationRole": "SSIS",
+            "code": "sis",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsrspcuqy7n",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsrspcu11x1",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsrspcumu2q",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmsrspcukx8b",
+            "applicationRole": "SSRS",
+            "code": "srs",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpcuif8h",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpcutzhw",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpcux46g",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpculujl",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpcuogha",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmengpcubudg",
+            "applicationRole": "Stat Engine",
+            "code": "eng",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcurwj8",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcuhh8k",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcux3vx",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtbxpcumnyd",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmfsspcuv49o",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmeclqcu1vup",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmeclqcu4m9a",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Test",
+            "server": "swpfmecltcucrl8",
+            "applicationRole": "Web Server External - Cli",
+            "code": "ecl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcuanmk",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcue8et",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcuh85o",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmtblqcuj47c",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swmtltblpcuirls",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swmtltblpcuyjak",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcu5ha6",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcu7mno",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpculyf3",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcurn36",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmtblpcuycr6",
+            "applicationRole": "Tableau",
+            "code": "tbl",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "Prod",
+            "server": "swpfmfsspcuowh2",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmfssqcunqn2",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          },
+          {
+            "env": "QA",
+            "server": "swpfmfssqcuq78o",
+            "applicationRole": "FileSync",
+            "code": "fss",
+            "appOwner": "Kumarakurubaran, Kavi",
+            "appOwnerEmail": "TBD",
+            "techAdmin": "Bader, Bachar",
+            "techAdminEmail": "TBD",
+            "matchStatus": "owner_override_applied",
+            "infrastructureOwner": "Bader, Bachar",
+            "infrastructureOwnerEmail": "TBD"
+          }
+        ],
+        "internetFacingOwnerBreakdown": [
+          {
+            "owner": "Bader, Bachar",
+            "count": 25,
+            "email": "TBD"
+          }
+        ],
+        "internetFacingRoleBreakdown": [
+          {
+            "role": "Tableau",
+            "count": 12
+          },
+          {
+            "role": "Web Server External - Cli",
+            "count": 9
+          },
+          {
+            "role": "FileSync",
+            "count": 4
+          }
+        ],
+        "notes": [
+          "App owner override applied: all app ownership uses Kumarakurubaran, Kavi.",
+          "Infrastructure owner override applied: all infrastructure/exposure ownership uses Bader, Bachar.",
+          "The mapping should be validated with Innocap CMDB / application inventory before being used for formal SLA ownership.",
+          "Rows marked inferred_from_* were derived from server naming convention and application code because the exact server name was not explicitly listed.",
+          "Raw vulnerability files did not include complete app-owner metadata, so ownership is added as enrichment data under assets/data/owners."
+        ]
+      }
+    },
+    "rawComputed": {
+      "generatedAt": "2026-06-16 20:17:33",
+      "council": {
+        "executiveSummary": {
+          "riskLevel": "High",
+          "riskTrend": "Needs remediation focus",
+          "topRisks": [
+            {
+              "rank": 1,
+              "risk": "Infrastructure SLA backlog",
+              "impact": "2426 vulnerabilities outside policy windows",
+              "owner": "Infrastructure / Vulnerability Management",
+              "status": "Needs focus"
+            },
+            {
+              "rank": 2,
+              "risk": "Application supply-chain findings",
+              "impact": "33793 findings in the leading AppSec category",
+              "owner": "Application Teams",
+              "status": "Prioritize"
+            },
+            {
+              "rank": 3,
+              "risk": "Internet-facing server exposure",
+              "impact": "25 internet-facing servers identified",
+              "owner": "Infrastructure",
+              "status": "Review exposure"
+            }
+          ],
+          "progressAgainstGoals": {
+            "slaCompliance": 14.4,
+            "overdue": 2426,
+            "assetCoverage": 99.2
+          },
+          "keyChanges": {
+            "value": "Historical data required",
+            "note": "Current files provide a point-in-time view. Trend and QoQ deltas require previous snapshots."
+          }
+        },
+        "riskPosture": {
+          "critical": 39,
+          "high": 1807,
+          "medium": 988,
+          "internetFacingServers": 25,
+          "internetFacingVulnerabilities": "Data required",
+          "crownJewelSystems": {
+            "value": "Data required",
+            "note": "Requires a crown-jewel / business-critical systems tag in the asset inventory."
+          },
+          "exploitableVulnerabilities": 111
+        },
+        "trends": {
+          "criticalCurrent": 39,
+          "criticalPrevious": "Data required",
+          "newVsRemediated": "Data required",
+          "mttr": {
+            "value": "Data required",
+            "note": "Requires historical first-seen / remediation-closed dates or periodic snapshots."
+          },
+          "agingBuckets": [
+            {
+              "name": "0-30 days",
+              "count": 372
+            },
+            {
+              "name": "31-60 days",
+              "count": 167
+            },
+            {
+              "name": "61-90 days",
+              "count": 93
+            },
+            {
+              "name": "90+ days",
+              "count": 2314
+            }
+          ],
+          "slaTrend": "Data required"
+        },
+        "slaCompliance": {
+          "weighted": 14.4,
+          "overdueTotal": 2426,
+          "criticalOverdue": 36,
+          "highOverdue": 1600,
+          "bySeverity": [
+            {
+              "severity": "Critical",
+              "target": 15,
+              "total": 39,
+              "within": 3,
+              "overdue": 36,
+              "compliance": 7.7
+            },
+            {
+              "severity": "High",
+              "target": 30,
+              "total": 1807,
+              "within": 207,
+              "overdue": 1600,
+              "compliance": 11.5
+            },
+            {
+              "severity": "Medium",
+              "target": 90,
+              "total": 988,
+              "within": 198,
+              "overdue": 790,
+              "compliance": 20
+            }
+          ]
+        },
+        "businessImpact": {
+          "customerDataSystems": "Data required",
+          "revenueSystems": "Data required",
+          "productionSystems": "Data required",
+          "identitySystems": "Data required",
+          "cloudInfrastructure": "Data required",
+          "note": "Requires business system classification / crown-jewel mapping."
+        },
+        "topRisks": [
+          {
+            "rank": 1,
+            "risk": "Infrastructure SLA backlog",
+            "impact": "2426 vulnerabilities outside policy windows",
+            "owner": "Infrastructure / Vulnerability Management",
+            "status": "Needs focus"
+          },
+          {
+            "rank": 2,
+            "risk": "Application supply-chain findings",
+            "impact": "33793 findings in the leading AppSec category",
+            "owner": "Application Teams",
+            "status": "Prioritize"
+          },
+          {
+            "rank": 3,
+            "risk": "Internet-facing server exposure",
+            "impact": "25 internet-facing servers identified",
+            "owner": "Infrastructure",
+            "status": "Review exposure"
+          }
+        ],
+        "exploitable": {
+          "count": 111,
+          "method": "Calculated from available exploit / KEV indicators where present, plus EPSS >= 0.5 as a proxy."
+        },
+        "coverage": {
+          "assetCoverage": 99.2,
+          "serverCoverage": 99.5,
+          "endpointCoverage": 99.2,
+          "cloudCoverage": "Data required",
+          "applicationCoverage": "Data required"
+        },
+        "ownership": [
+          {
+            "team": "Infrastructure",
+            "critical": 39,
+            "overdue": 2426,
+            "trend": "Data required"
+          },
+          {
+            "team": "Application",
+            "critical": 2,
+            "overdue": "Data required",
+            "trend": "Data required"
+          },
+          {
+            "team": "End-user compute",
+            "critical": "Data required",
+            "overdue": "Data required",
+            "trend": "Data required"
+          }
+        ],
+        "programMaturity": {
+          "mttd": "Data required",
+          "mttr": "Data required",
+          "slaCompliance": 14.4,
+          "riskReduction": "Historical data required",
+          "coverage": 99.2,
+          "automation": "Data required"
+        },
+        "exceptions": {
+          "riskAcceptances": "Data required",
+          "temporaryExceptions": "Data required",
+          "note": "Requires an exceptions / risk acceptance tracker."
+        },
+        "initiatives": [
+          "Patch automation rollout",
+          "Asset inventory improvement",
+          "Cloud scanning coverage",
+          "DevSecOps integration"
+        ],
+        "recommendedActions": [
+          "Enforce SLA accountability by owning team",
+          "Prioritize 90+ day vulnerabilities and Critical overdue items",
+          "Validate internet-facing exposure and services",
+          "Create crown-jewel mapping to connect vulnerabilities to business impact",
+          "Introduce historical snapshots to measure trends, MTTR and risk reduction"
+        ]
+      },
+      "application": {
+        "total": 35876,
+        "critical": 2,
+        "medium": 5,
+        "other": 201,
+        "score": 53,
+        "top10": [
+          {
+            "source": "Boost",
+            "severity": "Critical",
+            "application": "analytics-boost-security",
+            "category": "top10-vulnerable-components",
+            "state": "New",
+            "owner": "Development Teams"
+          },
+          {
+            "source": "Boost",
+            "severity": "Critical",
+            "application": "analytics-boost-security",
+            "category": "top10-vulnerable-components",
+            "state": "New",
+            "owner": "Development Teams"
+          },
+          {
+            "source": "Boost",
+            "severity": "Warning",
+            "application": "data",
+            "category": "top10-insecure-design",
+            "state": "New",
+            "owner": "Development Teams"
+          },
+          {
+            "source": "Boost",
+            "severity": "Warning",
+            "application": "data",
+            "category": "top10-insecure-design",
+            "state": "New",
+            "owner": "Development Teams"
+          },
+          {
+            "source": "Boost",
+            "severity": "Warning",
+            "application": "data",
+            "category": "top10-insecure-design",
+            "state": "New",
+            "owner": "Development Teams"
+          },
+          {
+            "source": "Invicti",
+            "severity": "Medium",
+            "application": "discover.innocap.com",
+            "category": "SSL Certificate Is About To Expire",
+            "state": "Present",
+            "owner": "Pierre Rocheleau"
+          },
+          {
+            "source": "Invicti",
+            "severity": "Medium",
+            "application": "Innocap.com",
+            "category": "SSL Certificate Is About To Expire",
+            "state": "FixedConfirmed",
+            "owner": "Pierre Rocheleau"
+          },
+          {
+            "source": "Invicti",
+            "severity": "Medium",
+            "application": "Innocap.com",
+            "category": "HTTP Strict Transport Security (HSTS) Errors and Warnings",
+            "state": "Present",
+            "owner": "Sidney Colgan"
+          },
+          {
+            "source": "Invicti",
+            "severity": "Medium",
+            "application": "Innocap.com",
+            "category": "HTTP Strict Transport Security (HSTS) Errors and Warnings",
+            "state": "Present",
+            "owner": "Sidney Colgan"
+          },
+          {
+            "source": "Invicti",
+            "severity": "Medium",
+            "application": "innocap.tv",
+            "category": "HTTP Strict Transport Security (HSTS) Errors and Warnings",
+            "state": "Present",
+            "owner": "Pierre Rocheleau"
+          }
+        ],
+        "severity": [
+          {
+            "name": "Critical",
+            "count": 2
+          },
+          {
+            "name": "Warning",
+            "count": 35668
+          },
+          {
+            "name": "Medium",
+            "count": 5
+          },
+          {
+            "name": "Minor",
+            "count": 115
+          },
+          {
+            "name": "Low",
+            "count": 24
+          },
+          {
+            "name": "Information",
+            "count": 62
+          }
+        ],
+        "priorities": [
+          {
+            "name": "supply-chain-missing-artifact-integrity-verification",
+            "count": 33793
+          },
+          {
+            "name": "top10-insecure-design",
+            "count": 1525
+          },
+          {
+            "name": "top10-injection",
+            "count": 211
+          },
+          {
+            "name": "cloud-weak-configuration",
+            "count": 139
+          },
+          {
+            "name": "top10-broken-access-control",
+            "count": 49
+          },
+          {
+            "name": "top10-vulnerable-components",
+            "count": 23
+          },
+          {
+            "name": "cloud-unencrypted-resources",
+            "count": 12
+          },
+          {
+            "name": "cloud-resources-public-access",
+            "count": 8
+          }
+        ],
+        "warning": 35668,
+        "minor": 115,
+        "low": 24,
+        "information": 62,
+        "severitySourceNote": "Boost.xlsx severity values are critical/warning/minor. Invicti.xlsx severity values are Medium/Low/Information."
+      },
+      "infrastructure": {
+        "critical": 39,
+        "high": 1807,
+        "medium": 988,
+        "total": 2834,
+        "score": 51,
+        "sla": [
+          {
+            "severity": "Critical",
+            "target": 15,
+            "total": 39,
+            "within": 3,
+            "overdue": 36,
+            "compliance": 7.7
+          },
+          {
+            "severity": "High",
+            "target": 30,
+            "total": 1807,
+            "within": 207,
+            "overdue": 1600,
+            "compliance": 11.5
+          },
+          {
+            "severity": "Medium",
+            "target": 90,
+            "total": 988,
+            "within": 198,
+            "overdue": 790,
+            "compliance": 20
+          }
+        ],
+        "top10": [
+          {
+            "name": "CVE-2026-31789",
+            "severity": "Critical",
+            "cvss": 9.8,
+            "epss": 0.00026,
+            "age": 27,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_1-devel;suse:libopenssl-1_0_0-devel;suse:libopenssl-1_1-devel-32bit;suse:lib"
+          },
+          {
+            "name": "CVE-2026-28387",
+            "severity": "Critical",
+            "cvss": 9.8,
+            "epss": 0.00042,
+            "age": 27,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_1-devel;suse:libopenssl-1_0_0-devel;suse:libopenssl-1_1-de"
+          },
+          {
+            "name": "CVE-2026-28388",
+            "severity": "High",
+            "cvss": 7.5,
+            "epss": 0.00021,
+            "age": 28,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_1-devel;suse:libopenssl-1_0_0-devel;suse:libopenssl-1_1-de"
+          },
+          {
+            "name": "CVE-2026-31790",
+            "severity": "High",
+            "cvss": 7.5,
+            "epss": 0.00017,
+            "age": 27,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_0_0-devel;suse:libopenssl-3-devel;suse:libopenssl10;suse:libopenssl1_0_0;sus"
+          },
+          {
+            "name": "CVE-2026-28390",
+            "severity": "High",
+            "cvss": 7.5,
+            "epss": 0.0004,
+            "age": 27,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_1-devel;suse:openssl-1_1;suse:libopenssl-3-devel;suse:libo"
+          },
+          {
+            "name": "CVE-2026-28389",
+            "severity": "High",
+            "cvss": 7.5,
+            "epss": 0.0004,
+            "age": 27,
+            "exposedMachines": 1257,
+            "software": "ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;debian:openssl;suse:libopenssl-1_1-devel;suse:libopenssl-1_0_0-devel;suse:libopenssl-1_1-de"
+          },
+          {
+            "name": "CVE-2025-69419",
+            "severity": "Low",
+            "cvss": 3.3,
+            "epss": 0.00063,
+            "age": 98,
+            "exposedMachines": 1250,
+            "software": "oracle:compat;oracle:openssl;ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;oracle:mysql;oracle:peoplesoft_enterprise_peopletools;oracle:b"
+          },
+          {
+            "name": "CVE-2025-9230",
+            "severity": "High",
+            "cvss": 7.5,
+            "epss": 0.00034,
+            "age": 216,
+            "exposedMachines": 1249,
+            "software": "oracle:edk2;oracle:openssl;ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;oracle:business_intelligence;oracle:mysql;oracle:mysql_connector"
+          },
+          {
+            "name": "CVE-2025-15467",
+            "severity": "Critical",
+            "cvss": 9.8,
+            "epss": 0.00937,
+            "age": 98,
+            "exposedMachines": 1248,
+            "software": "oracle:openssl;ubuntu:openssl;openssl:openssl;oracle:mysql;oracle:business_intelligence;oracle:mysql_workbench;oracle:peoplesoft_enterprise_"
+          },
+          {
+            "name": "CVE-2025-69420",
+            "severity": "Medium",
+            "cvss": 6.5,
+            "epss": 0.00303,
+            "age": 97,
+            "exposedMachines": 1248,
+            "software": "oracle:openssl;ubuntu:openssl1.0;ubuntu:openssl;openssl:openssl;oracle:mysql;oracle:peoplesoft_enterprise_peopletools;oracle:business_intell"
+          }
+        ],
+        "weightedSla": 14.4
+      },
+      "assets": {
+        "total": 1348,
+        "onboarded": 1337,
+        "coverage": 99.2,
+        "coverageByType": [
+          {
+            "type": "End-user compute",
+            "total": 597,
+            "onboarded": 592,
+            "coverage": 99.2
+          },
+          {
+            "type": "Windows notebooks/workstations",
+            "total": 531,
+            "onboarded": 527,
+            "coverage": 99.2
+          },
+          {
+            "type": "Windows servers",
+            "total": 193,
+            "onboarded": 192,
+            "coverage": 99.5
+          },
+          {
+            "type": "Linux",
+            "total": 23,
+            "onboarded": 22,
+            "coverage": 95.7
+          },
+          {
+            "type": "Virtual desktop",
+            "total": 3,
+            "onboarded": 3,
+            "coverage": 100
+          },
+          {
+            "type": "AKS",
+            "total": 1,
+            "onboarded": 1,
+            "coverage": 100
+          }
+        ],
+        "groups": [
+          {
+            "group": "Risk and Data",
+            "assets": 317
+          },
+          {
+            "group": "Information Technology",
+            "assets": 205
+          },
+          {
+            "group": "Servers Windows",
+            "assets": 194
+          },
+          {
+            "group": "Platform Operations",
+            "assets": 184
+          },
+          {
+            "group": "Workstations Windows",
+            "assets": 112
+          },
+          {
+            "group": "Platform Accounting",
+            "assets": 107
+          },
+          {
+            "group": "Investment",
+            "assets": 43
+          },
+          {
+            "group": "UnassignedGroup",
+            "assets": 29
+          },
+          {
+            "group": "Platform Management",
+            "assets": 28
+          },
+          {
+            "group": "Finance",
+            "assets": 15
+          },
+          {
+            "group": "Talent and Culture",
+            "assets": 12
+          },
+          {
+            "group": "Structuring",
+            "assets": 12
+          }
+        ],
+        "exposure": [
+          {
+            "level": "Medium",
+            "assets": 1255,
+            "pct": 93.1
+          },
+          {
+            "level": "High",
+            "assets": 74,
+            "pct": 5.5
+          },
+          {
+            "level": "No data available",
+            "assets": 15,
+            "pct": 1.1
+          },
+          {
+            "level": "Low",
+            "assets": 4,
+            "pct": 0.3
+          }
+        ]
+      },
+      "internet": {
+        "count": 25,
+        "running": 25,
+        "servers": [
+          {
+            "name": "swpfmeclpcu8sq6",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "RG-PFM-PROD-CU-ECL-3SX6",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclpcugodd",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "RG-PFM-PROD-CU-ECL-3SX6",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclpcupnpr",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "RG-PFM-PROD-CU-ECL-3SX6",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclpcuruv3",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "RG-PFM-PROD-CU-ECL-3SX6",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclqcu1vup",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "RG-PFM-QA-CU-ECL-62QA",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclqcu4m9a",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-ecl-62qa",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclqcu56sv",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "RG-PFM-QA-CU-ECL-5N4W",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmeclqcug0nr",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "RG-PFM-QA-CU-ECL-5N4W",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmecltcucrl8",
+            "subscription": "sb-pfm-tst-1a4d",
+            "resourceGroup": "rg-pfm-tst-cu-ecl-wl07",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swmtltblpcuirls",
+            "subscription": "sb-inno-mtl",
+            "resourceGroup": "rg-mtl-prod-cu-tbl-782z",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swmtltblpcuyjak",
+            "subscription": "sb-inno-mtl",
+            "resourceGroup": "rg-mtl-prod-cu-tbl-782z",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblpcu5ha6",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-tbl-22eo",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblpcu7mno",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-tbl-0063",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblpculyf3",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-tbl-0063",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblpcurn36",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-tbl-503w",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblpcuycr6",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-tbl-0063",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblqcuanmk",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-tbl-56en",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblqcue8et",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-tbl-5646",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblqcuh85o",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-tbl-56en",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblqcuhb3p",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-tbl-56en",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmtblqcuj47c",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-tbl-56en",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmfsspcuowh2",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-fss-25kb",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmfsspcuv49o",
+            "subscription": "sb-pfm-prod-1a4d",
+            "resourceGroup": "rg-pfm-prod-cu-fss-25kb",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmfssqcunqn2",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "RG-PFM-QA-CU-FSS-9Q41",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          },
+          {
+            "name": "swpfmfssqcuq78o",
+            "subscription": "sb-pfm-qa-1a4d",
+            "resourceGroup": "rg-pfm-qa-cu-fss-9q41",
+            "location": "Central US",
+            "status": "Running",
+            "os": "Windows",
+            "publicIp": "-"
+          }
+        ]
+      }
+    }
+  },
+  "AZURE_DASHBOARD_CONFIG": {
+    "enabled": true,
+    "dataBaseUrl": "assets/data",
+    "dataFile": "dashboard-data.json",
+    "sasToken": "",
+    "refreshIntervalSeconds": 300,
+    "cacheBuster": true,
+    "showSourceStatus": true
+  },
+  "DashboardAzureLoader": {
+    "load": null,
+    "startAutoRefresh": null,
+    "forceRefresh": null,
+    "state": {
+      "mode": "azure",
+      "lastRefresh": "2026-07-07 11:37:19.019000+00:00",
+      "lastError": null,
+      "sourceUrl": "assets/data/dashboard-data.json"
+    },
+    "config": {
+      "enabled": true,
+      "dataBaseUrl": "assets/data",
+      "dataFile": "dashboard-data.json",
+      "sasToken": "",
+      "refreshIntervalSeconds": 300,
+      "cacheBuster": true,
+      "showSourceStatus": true
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cybersecurity Council Vulnerability Management Report - CISO Level</title>
+<link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="title">
+      <img class="logo" src="assets/images/innocap-logo.png" alt="Innocap" onerror="this.style.display='none'" />
+      <div><h1>Cybersecurity Council<br/>Vulnerability Management Report <span class="page-badge">CISO Level</span></h1><div id="sources" style="margin-top:6px"></div></div>
+    </div>
+    <div class="period"><b>Reporting Period:</b> <span id="period"></span><br/><b>Generated:</b> <span id="generated"></span><br/><span id="dataStatus" class="data-status local">Local data mode</span><br/><div class="btns"><button class="btn" onclick="window.print()">Export PDF</button><button class="btn" onclick="window.forceAzureRefresh ? window.forceAzureRefresh() : location.reload()">Refresh Data ↻</button></div><div style="margin-top:5px;color:#8eaabd">Azure-ready · assets folder structure</div></div>
+  </div>
+  <div class="grid">
+    <section class="card pad executive"><h3 class="card-title"><span><span class="num">1.</span> Executive Summary</span><span class="chip">One-page posture</span></h3><div class="posture"><div class="shield">!</div><div><h2>Overall vulnerability risk level</h2><div id="riskLevel" class="level"></div><div id="riskTrend" class="yellow" style="font-weight:900"></div></div></div><ul id="execBullets" class="bullets"></ul><h3 class="card-title" style="margin-top:12px"><span>Top 3 security issues</span><span class="chip">Council focus</span></h3><table class="table"><tbody id="top3"></tbody></table></section>
+    <section class="card pad wide"><h3 class="card-title"><span><span class="num">2.</span> Security Posture Overview</span><span class="chip"><span id="score"></span></span></h3><div id="riskStrip" class="risk-strip"></div><div id="postureMicros" class="mini-grid" style="margin-top:8px"></div><div id="appFindingCards" class="app-cards" style="margin-top:8px"></div><div id="appFindingBreakdown" class="app-breakdown" style="margin-top:8px"></div></section>
+    <section class="card pad wide"><h3 class="card-title"><span><span class="num">3.</span> Vulnerability Trends</span><span class="chip dummy">Trend history demo</span></h3><div id="trendCharts" class="charts"></div><h3 class="card-title" style="margin-top:8px"><span>Vulnerability aging</span><span class="chip">Real CVE age buckets</span></h3><div id="aging" class="aging"></div><div class="source-note">Trend charts use dummy historical values; aging buckets are calculated from CVEs.xlsx.</div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">4.</span> SLA / Policy Compliance</span><span class="chip">7/14/30/90 SLO</span></h3><table class="table"><thead><tr><th>Severity</th><th>SLO</th><th>Compliance</th><th>Within</th><th>Overdue</th></tr></thead><tbody id="slaTable"></tbody></table></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">5.</span> Business Impact & Risk Context</span><span class="chip dummy">CMDB needed</span></h3><div id="impact" class="impact"></div><div class="source-note">Business impact counts are dummy until crown-jewel / CMDB tags are provided.</div></section>
+    <section class="card pad wide"><h3 class="card-title"><span><span class="num">6.</span> Top 10 Issues</span><span class="chip">Issue priority logic</span></h3><table class="table"><thead><tr><th>Rank</th><th>Issue</th><th>Impact</th><th>Owner</th><th>Status</th></tr></thead><tbody id="risks"></tbody></table><div class="source-note">Issue priority = severity + exploitability + exposure + aging + business context.</div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">7.</span> Exploitable Vulnerabilities</span><span class="chip">KEV / threat intel</span></h3><div id="exploit"></div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">8.</span> Asset Coverage</span><span class="chip">Scanned vs inventory</span></h3><div id="coverage"></div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">9.</span> Root Cause Analysis</span><span class="chip dummy">AI-ready</span></h3><div id="rootCause" class="bars2"></div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">10.</span> Remediation Ownership</span><span class="chip">Accountability</span></h3><table class="table"><thead><tr><th>Team</th><th>Owner Name</th><th>Critical</th><th>Overdue</th><th>Trend</th></tr></thead><tbody id="ownership"></tbody></table><div id="appOwnerMatrix" class="owner-matrix"></div></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">11.</span> Maturity Metrics</span><span class="chip">Formulas</span></h3><table class="table"><tbody id="maturity"></tbody></table><div id="maturityFormula" class="formula"></div></section>
+    <section class="card pad wide"><h3 class="card-title"><span><span class="num">12.</span> Exceptions & Risk Acceptance</span><span class="chip dummy">Tracker placeholder</span></h3><table class="table"><thead><tr><th>Exception</th><th>Justification</th><th>Expiry</th><th>Status</th></tr></thead><tbody id="exceptions"></tbody></table></section>
+    <section class="card pad"><h3 class="card-title"><span><span class="num">13.</span> Major Initiatives</span><span class="chip">Progress</span></h3><div id="initiatives" class="initiatives"></div></section>
+    <section class="card pad wide"><h3 class="card-title"><span><span class="num">14.</span> Recommended Council Actions</span><span class="chip">Decisions requested</span></h3><div id="actions"></div></section>
+  </div>
+  <div class="footer"><div class="tagline">Continued focus on remediation, automation, and accountability is required to reduce risk.</div><div class="watermark">Files are structured under /assets: css, js, data, raw data, images.</div></div>
+</div>
+<script src="assets/js/dashboard-data.js"></script>
+<script src="assets/js/azure-config.js"></script>
+<script src="assets/js/azure-data-loader.js"></script>
+<script src="assets/js/render-dashboard.js"></script>
+</body>
+</html>
